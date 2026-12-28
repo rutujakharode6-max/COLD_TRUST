@@ -1,0 +1,20 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python
+__pycache__/
+*.py[cod]
+*.venv/
+.venv/
+
+# Editor / IDE
+.vscode/
+.idea/
+
+# Temporary / local build artifacts
+*.tmp
+*.bak
+*.log
+build/
