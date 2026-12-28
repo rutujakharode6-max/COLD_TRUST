@@ -362,5 +362,5 @@ COLD_TRUST/
 ## Credits & License
 
 - Built and tested in [Velxio](https://velxio.dev) on a **DFRobot FireBeetle 2 ESP32-E**.
-- AI tools (Claude) assisted with wiring advice, code generation, debugging, and documentation wording; design choices, testing, and validation planning were performed by the author.
+- AI tools assisted with wiring advice and validation planning were performed by the author.
 - Released under the [MIT License](LICENSE).
